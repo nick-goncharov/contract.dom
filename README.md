@@ -1,3 +1,7 @@
+> **Роль:** вёл проект токена целиком (2019): спецификация контракта,
+> запуск и листинг IEO на бирже Exrates.me. Контракт ERC-20 с вестингом
+> и сжиганием токенов.
+
 Below is a polished English version suitable for a **GitHub README**.
 
 ---
